@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>HomeLab | Mi servidor</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            Home<span>Lab.</span>
+        </div>
+
+        <div class="status">
+            <span class="dot"></span>
+            Página cargada
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+
+            <div class="badge">
+                HOMEDROID · GITHUB
+            </div>
+
+            <h1>
+                Mi propio servidor.
+                <br>
+                <span>Mi propia nube.</span>
+            </h1>
+
+            <p>
+                Una página web alojada en mi teléfono,
+                conectada a GitHub y diseñada para
+                experimentar con despliegues automáticos.
+            </p>
+
+            <button id="btnTest">
+                Probar interacción →
+            </button>
+
+            <div id="message" aria-live="polite"></div>
+
+        </section>
+
+        <section class="cards">
+
+            <article>
+                <div class="icon">⚡</div>
+                <h2>HomeDroid</h2>
+                <p>Servidor Android</p>
+            </article>
+
+            <article>
+                <div class="icon">⌘</div>
+                <h2>GitHub</h2>
+                <p>Control de versiones</p>
+            </article>
+
+            <article>
+                <div class="icon">↻</div>
+                <h2>Auto Deploy</h2>
+                <p>Revisión cada 5 minutos</p>
+            </article>
+
+        </section>
+    </main>
+
+    <footer>
+        <span>HomeLab · Proyecto experimental</span>
+        <span id="version"></span>
+    </footer>
+
+</body>
+</html>
